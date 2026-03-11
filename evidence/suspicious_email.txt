@@ -1,0 +1,24 @@
+From: PayPal Security <security@paypaI-support.com>
+To: user@email.com
+Subject: Action Required: Unusual Activity Detected on Your PayPal Account
+
+Dear PayPal Customer,
+
+We recently detected unusual login activity associated with your PayPal account from an unrecognized device and location.
+
+For your protection, access to certain account features has been temporarily limited until we can confirm your identity.
+
+To restore full access to your account, please verify your information by visiting the secure link below:
+
+http://paypal-account-verification-security.com/login
+
+If you do not verify your account within 24 hours, your account may be permanently restricted to prevent unauthorized transactions.
+
+If you believe this alert was sent in error, please log in immediately and review your recent account activity.
+
+Thank you for helping us keep your account secure.
+
+Sincerely,  
+PayPal Account Security Team
+
+© 2026 PayPal Inc. All rights reserved.
